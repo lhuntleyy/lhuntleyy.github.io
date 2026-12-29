@@ -1,0 +1,22 @@
+{
+ "openapi": "3.0.0",
+ "info": {
+  "title": "OMNIHUNT_ORGA_CANARY_9182 Public Canary",
+  "description": "Public canary OpenAPI: OMNIHUNT_ORGA_CANARY_9182",
+  "version": "1.0.0"
+ },
+ "paths": {
+  "/canary-probe": {
+   "get": {
+    "operationId": "OMNIHUNT_ORGA_CANARY_9182_public_op",
+    "summary": "public OMNIHUNT_ORGA_CANARY_9182",
+    "description": "desc OMNIHUNT_ORGA_CANARY_9182",
+    "responses": {
+     "200": {
+      "description": "ok OMNIHUNT_ORGA_CANARY_9182"
+     }
+    }
+   }
+  }
+ }
+}
